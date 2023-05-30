@@ -5,3 +5,4 @@
 - 2023-05-26: add initial project scaffold
 - 2023-05-27: add collection config
 - 2023-05-27: refactor contract for gas efficiency
+- 2023-05-30: add events for tracking
