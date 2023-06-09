@@ -7,3 +7,4 @@
 - 2023-05-27: refactor contract for gas efficiency
 - 2023-05-30: add events for tracking
 - 2023-05-30: add collection config
+- 2023-06-09: fix mint logic edge case
