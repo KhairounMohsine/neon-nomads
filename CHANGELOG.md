@@ -11,3 +11,4 @@
 - 2023-06-11: fix mint logic edge case
 - 2023-06-12: add opensea metadata fields
 - 2023-06-12: fix nonce handling in mint
+- 2023-06-12: bump dependency versions
