@@ -9,3 +9,4 @@
 - 2023-05-30: add collection config
 - 2023-06-09: fix mint logic edge case
 - 2023-06-11: fix mint logic edge case
+- 2023-06-12: add opensea metadata fields
